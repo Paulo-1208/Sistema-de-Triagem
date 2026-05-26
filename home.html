@@ -1,0 +1,196 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css">
+
+    <style>
+
+        body{
+            background-color: #f4f7fb;
+        }
+
+        /* Banner principal */
+        .banner{
+            background-image: url('https://www.uniaoquimica.com.br/wp-content/uploads/2021/06/dia-hospital.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 500px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            position: relative;
+        }
+
+        /* camada escura sobre a imagem */
+        .banner::before{
+            content: "";
+            position: absolute;
+
+            width: 100%;
+            height: 100%;
+
+            background-color: rgba(0,0,0,0.5);
+        }
+
+        .banner-content{
+            position: relative;
+            color: white;
+            text-align: center;
+            z-index: 1;
+        }
+
+        .banner-content h1{
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        .banner-content p{
+            font-size: 22px;
+        }
+
+        /* Card institucional */
+        .info-card{
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .info-card p{
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        /* Footer */
+        footer{
+            background-color: #0d6efd;
+            color: white;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Hospital São Francisco
+            </a>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#menu">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ml-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="home.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="triagem.html">
+                            Formulário de Triagem
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- Banner -->
+    <section class="banner">
+
+        <div class="banner-content">
+
+            <h1>Hospital São Francisco</h1>
+
+            <p>
+                Excelência, cuidado e atendimento humanizado
+            </p>
+
+            <a href="triagem.html" class="btn btn-light btn-lg mt-3">
+                Realizar Triagem
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Conteúdo -->
+    <section class="container mt-5">
+
+        <div class="card info-card p-4">
+
+            <div class="card-body">
+
+                <h2 class="text-primary mb-4 text-center">
+                    Sobre o Hospital
+                </h2>
+
+                <p>
+                    O Hospital São Francisco é uma instituição dedicada ao cuidado,
+                    bem-estar e qualidade de vida de seus pacientes. Com atendimento
+                    humanizado e uma equipe altamente capacitada, o hospital oferece
+                    serviços médicos de excelência, priorizando segurança, agilidade
+                    e conforto em todos os atendimentos.
+                </p>
+
+                <p>
+                    Nossa missão é proporcionar um atendimento eficiente e acolhedor,
+                    utilizando tecnologia e organização para garantir a melhor
+                    experiência aos pacientes e acompanhantes. Atuamos 24 horas por
+                    dia em serviços de emergência, triagem, consultas e especialidades
+                    médicas, sempre comprometidos com a saúde e a confiança da comunidade.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="text-center">
+
+    <h5>Hospital São Francisco</h5>
+
+    <p>
+        Atendimento 24 horas • Emergência • Especialidades Médicas
+    </p>
+
+    <small>
+        © 2026 Todos os direitos reservados
+    </small>
+
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+
+</body>
+</html>
